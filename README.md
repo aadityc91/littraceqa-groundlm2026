@@ -220,6 +220,14 @@ python reproduce.py --tier 0   # repo + released dataset only: no PDFs, no model
 | T1 | `cache/parsed/` | the page-selection measurement (52.6% → 100%) |
 | T2 | `cache/llm/`, `pdfs/` | full stage-2 replay: expects **zero cache misses** and byte-identical output |
 
+The response cache for T2 is published as a [release
+asset](https://github.com/aadityc91/littraceqa-groundlm2026/releases/tag/v1.0)
+(`cache-llm.tar.gz`, sha256 pinned in the release notes) — extract into
+`cache/llm/`. It is released separately from the code tree because its
+vision-model entries contain verbatim transcriptions of tables from the source
+papers. PDFs and parses are reacquired locally via `src/fetch_pdfs.py`,
+`src/proceedings.py` and `src/parse_pdfs.py`.
+
 All six checks pass at submission, T2 included.
 
 Note T1 is pinned to the stage-1c artifact it was measured against

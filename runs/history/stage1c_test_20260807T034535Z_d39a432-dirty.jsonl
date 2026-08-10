@@ -1,0 +1,71 @@
+{"query_id": "ltqa_033b9d024c4f0dee", "gold_papers": [{"paper_id": "iccv2025_00046"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_03af2c583a696a04", "gold_papers": [{"paper_id": "naacl2025_00199"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_090478d0ddf8d27f", "gold_papers": [{"paper_id": "icml2025_00614"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_0a98ae6877634bf1", "gold_papers": [{"paper_id": "iccv2025_01864"}, {"paper_id": "iccv2025_00782"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_0ebcb34dc966f506", "gold_papers": [{"paper_id": "naacl2025_01103"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_16a585ec64d3fe52", "gold_papers": [{"paper_id": "iccv2025_02681"}, {"paper_id": "iccv2025_02684"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_1a7bdefccf618e42", "gold_papers": [{"paper_id": "iccv2025_00547"}, {"paper_id": "iccv2025_00030"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_1d16eb94175e070f", "gold_papers": [{"paper_id": "iccv2025_02029"}, {"paper_id": "iccv2025_02211"}, {"paper_id": "iccv2025_02247"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_1d2f37bc9076dcff", "gold_papers": [{"paper_id": "naacl2025_00627"}, {"paper_id": "naacl2025_01120"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_22ff7b719c5625d4", "gold_papers": [{"paper_id": "naacl2025_00080"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_2391a0f9afd48008", "gold_papers": [{"paper_id": "naacl2025_00641"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_25546519dfb273c8", "gold_papers": [{"paper_id": "iccv2025_00001"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_26a8f5550df35020", "gold_papers": [{"paper_id": "iccv2025_00456"}, {"paper_id": "iccv2025_00469"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_340528fbecedf89a", "gold_papers": [{"paper_id": "iccv2025_00067"}, {"paper_id": "iccv2025_00035"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_394b3fcabbc496d9", "gold_papers": [{"paper_id": "iccv2025_00760"}, {"paper_id": "eccv2024_01440"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_3ad5f1a526f9f732", "gold_papers": [{"paper_id": "naacl2025_00889"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_3bfb8111c92ba3d5", "gold_papers": [{"paper_id": "acl2025_00111"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_40ab1c7fd673a09f", "gold_papers": [{"paper_id": "iccv2025_00619"}, {"paper_id": "iccv2025_00613"}, {"paper_id": "iccv2025_00591"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_4900eb2c71c890c8", "gold_papers": [{"paper_id": "iccv2025_02301"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_4de695d77c51ca01", "gold_papers": [{"paper_id": "naacl2025_00045"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_571b8ccefde36062", "gold_papers": [{"paper_id": "iccv2025_02468"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_5b08acb319329757", "gold_papers": [{"paper_id": "iccv2025_02101"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_5b2e215fa95f0a6e", "gold_papers": [{"paper_id": "iccv2025_02450"}, {"paper_id": "iccv2025_02493"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_5e0dfcb644ec0a04", "gold_papers": [{"paper_id": "acl2025_00453"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_62588bf6eaca46d0", "gold_papers": [{"paper_id": "iccv2025_00058"}, {"paper_id": "iccv2025_00049"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_69178ae8aa769eda", "gold_papers": [{"paper_id": "iccv2025_02606"}, {"paper_id": "iccv2025_02607"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_69ae5bd5f986062e", "gold_papers": [{"paper_id": "iccv2025_01864"}, {"paper_id": "iccv2025_00782"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_729fa13078b8135f", "gold_papers": [{"paper_id": "naacl2025_00627"}, {"paper_id": "naacl2025_01120"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_751e3be5540b9fa5", "gold_papers": [{"paper_id": "naacl2025_00513"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_7d7e93465a7c030d", "gold_papers": [{"paper_id": "iccv2025_02565"}, {"paper_id": "iccv2025_02668"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_8e7d0874e09f6377", "gold_papers": [{"paper_id": "iccv2025_01016"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_97a49a0392eeaee0", "gold_papers": [{"paper_id": "acl2025_00183"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_98ff929cb222a1b3", "gold_papers": [{"paper_id": "naacl2025_01020"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_9c93b4c3fdb98c15", "gold_papers": [{"paper_id": "naacl2025_00641"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_9f1c905a5cf41a70", "gold_papers": [{"paper_id": "acl2025_00011"}, {"paper_id": "iccv2025_01015"}, {"paper_id": "naacl2025_00007"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_a24c157315314b97", "gold_papers": [{"paper_id": "iccv2025_00213"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_a2c8b9763a7ce26e", "gold_papers": [{"paper_id": "iccv2025_00058"}, {"paper_id": "iccv2025_00049"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_a467625518ca3ac4", "gold_papers": [{"paper_id": "acl2025_02021"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_a4bf90a191e1bac8", "gold_papers": [{"paper_id": "iccv2025_00902"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_a805cd7e63c6a6a3", "gold_papers": [{"paper_id": "acl2025_00319"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_ab60eb571239314b", "gold_papers": [{"paper_id": "naacl2025_00609"}, {"paper_id": "naacl2025_00630"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_b0afd4b6df08954b", "gold_papers": [{"paper_id": "iccv2025_00009"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_b18f17b22f0bfdbe", "gold_papers": [{"paper_id": "acl2025_00227"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_b61b62d2801d5f07", "gold_papers": [{"paper_id": "iccv2025_00097"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_ba83892a544258a6", "gold_papers": [{"paper_id": "iccv2025_00699"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_bde426d34c7e10bd", "gold_papers": [{"paper_id": "naacl2025_00627"}, {"paper_id": "naacl2025_01120"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_bed9aa4a54795d63", "gold_papers": [{"paper_id": "iccv2025_01050"}, {"paper_id": "iccv2025_01167"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_c0b2f8616b032d4b", "gold_papers": [{"paper_id": "iccv2025_01958"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_c4708554d734f4e1", "gold_papers": [{"paper_id": "iccv2025_00881"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_c95d638c01295a12", "gold_papers": [{"paper_id": "iccv2025_02029"}, {"paper_id": "iccv2025_02211"}, {"paper_id": "iccv2025_02247"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_cbad41e189930190", "gold_papers": [{"paper_id": "naacl2025_00069"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_cf29b3a6608039ea", "gold_papers": [{"paper_id": "acl2025_00597"}, {"paper_id": "acl2025_00279"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_cf4bd6505d859121", "gold_papers": [{"paper_id": "acl2025_00011"}, {"paper_id": "iccv2025_01015"}, {"paper_id": "naacl2025_00007"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_d2b9a56db69fe43c", "gold_papers": [{"paper_id": "cvpr2025_01603"}, {"paper_id": "neurips2025_03867"}, {"paper_id": "neurips2025_02357"}, {"paper_id": "cvpr2025_01372"}, {"paper_id": "emnlp2025_01784"}, {"paper_id": "cvpr2025_00341"}, {"paper_id": "iccv2025_02128"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_d89df503ec813f2e", "gold_papers": [{"paper_id": "iccv2025_00052"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_dada5a958af5068b", "gold_papers": [{"paper_id": "iccv2025_02453"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_db8e3f7d548a7d24", "gold_papers": [{"paper_id": "naacl2025_00010"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_dc59b0be539a1b22", "gold_papers": [{"paper_id": "iccv2025_00034"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_dcaf2cccb716dcea", "gold_papers": [{"paper_id": "iccv2025_00046"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_dd9546c035c87d9c", "gold_papers": [{"paper_id": "iccv2025_00038"}, {"paper_id": "iccv2025_00368"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_de53de0c4394d292", "gold_papers": [{"paper_id": "iccv2025_01838"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_e025ced58eec5fd9", "gold_papers": [{"paper_id": "iccv2025_02619"}, {"paper_id": "iccv2025_02687"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_e721a5153814527f", "gold_papers": [{"paper_id": "acl2025_00453"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_e9269a60704ac5c6", "gold_papers": [{"paper_id": "acl2025_01350"}, {"paper_id": "acl2025_00507"}, {"paper_id": "iccv2025_00928"}, {"paper_id": "cvpr2025_00548"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_eb04a1b29408f7bb", "gold_papers": [{"paper_id": "iccv2025_00547"}, {"paper_id": "iccv2025_00030"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_f0de7fb4352ad29c", "gold_papers": [{"paper_id": "naacl2025_00589"}, {"paper_id": "naacl2025_00683"}, {"paper_id": "naacl2025_00759"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_f399a24775b6f0b8", "gold_papers": [{"paper_id": "iccv2025_02396"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_f6ae14ff5b8d177b", "gold_papers": [{"paper_id": "acl2025_01350"}, {"paper_id": "acl2025_00507"}, {"paper_id": "iccv2025_00928"}, {"paper_id": "cvpr2025_00548"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_f7ead099a16ddbcd", "gold_papers": [{"paper_id": "naacl2025_00327"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_fca1b7d3c8a697aa", "gold_papers": [{"paper_id": "iccv2025_00693"}], "evidence": [], "answer": {}}
+{"query_id": "ltqa_ffb8499a6cbd3c4d", "gold_papers": [{"paper_id": "iccv2025_00948"}], "evidence": [], "answer": {}}

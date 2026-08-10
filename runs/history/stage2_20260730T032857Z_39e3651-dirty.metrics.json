@@ -1,0 +1,29 @@
+{
+ "metrics": {
+  "paper_precision_macro": 0.8396103896103897,
+  "paper_recall_macro": 0.8454545454545455,
+  "paper_f1_macro": 0.8253719008264463,
+  "evidence_precision_macro": 0.4749586776859504,
+  "evidence_recall_macro": 0.48434343434343435,
+  "evidence_f1_macro": 0.45550032343135793,
+  "multiple_choice_accuracy": 0.8780487804878049,
+  "freeform_exact_match": 0.5,
+  "table_row_f1_macro": 0.5591908091908092,
+  "table_cell_accuracy_macro": 0.40009990009990015,
+  "table_cell_accuracy_micro": 0.37037037037037035
+ },
+ "details": {
+  "total": 55,
+  "missing_prediction_count": 0,
+  "extra_prediction_count": 0,
+  "table_cell_correct": 10,
+  "table_cell_total": 27,
+  "missing_predictions": [],
+  "extra_predictions": []
+ },
+ "provenance": {
+  "model": "claude-sonnet-5",
+  "cache_gen": "g2",
+  "cli_version": "2.1.220 (Claude Code)"
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "recorded": "2026-08-07",
+  "source": "https://huggingface.co/spaces/YimuWang/GroundLM-2026-Eval",
+  "split": "littraceqa-test",
+  "team": "Everest",
+  "submission_file": "runs/stage2_test.jsonl",
+  "transcribed_from": "Space submission history row, pasted verbatim by the operator",
+  "submissions": [
+    {
+      "at": "2026-08-06T23:41:18-04:00", "id": "7d2bc583f360", "status": "succeeded",
+      "composite": 0.488576, "note": "before the FILL_TO correction",
+      "metrics": {"paper_precision_macro": 0.452716, "paper_recall_macro": 0.773474,
+        "paper_f1_macro": 0.516778, "evidence_precision_macro": 0.484038,
+        "evidence_recall_macro": 0.462441, "evidence_f1_macro": 0.447787,
+        "multiple_choice_accuracy": 0.84, "freeform_exact_match": null,
+        "table_row_f1_macro": 0.421429, "table_cell_accuracy_macro": 0.242063,
+        "table_cell_accuracy_micro": 0.287356}
+    },
+    {
+      "at": "2026-08-06T23:53:07-04:00", "status": "succeeded",
+      "composite": 0.5679, "note": "after FILL_TO=1, before the MC debias",
+      "metrics": {"paper_precision_macro": 0.8295, "paper_recall_macro": 0.7594,
+        "paper_f1_macro": 0.7618, "evidence_precision_macro": 0.4793,
+        "evidence_recall_macro": 0.4484, "evidence_f1_macro": 0.4407,
+        "multiple_choice_accuracy": 0.8400, "freeform_exact_match": null,
+        "table_row_f1_macro": 0.4214, "table_cell_accuracy_macro": 0.2421,
+        "table_cell_accuracy_micro": 0.2874}
+    },
+    {
+      "at": "2026-08-07T01:18:23-04:00", "status": "succeeded",
+      "composite": 0.5768, "note": "FINAL: after the MC option-order debias",
+      "metrics": {"paper_precision_macro": 0.8295, "paper_recall_macro": 0.7594,
+        "paper_f1_macro": 0.7618, "evidence_precision_macro": 0.4793,
+        "evidence_recall_macro": 0.4484, "evidence_f1_macro": 0.4407,
+        "multiple_choice_accuracy": 0.9200, "freeform_exact_match": null,
+        "table_row_f1_macro": 0.4214, "table_cell_accuracy_macro": 0.2421,
+        "table_cell_accuracy_micro": 0.2874}
+    }
+  ],
+  "composite_formula_check": {
+    "definition": "mean(paper_f1_macro, evidence_f1_macro, mean(available answer metrics incl. table_cell_accuracy_MACRO))",
+    "recomputed_final": 0.576778,
+    "reported_final": 0.5768,
+    "reconciles": true
+  }
+}

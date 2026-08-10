@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+data/
+pdfs/
+pdfs_alt/
+cache/
+dist/
+*.aux
+*.log
+*.bbl
+*.blg
+*.out

@@ -1,0 +1,120 @@
+{
+ "mode": "report",
+ "verdicts": {
+  "ltqa_03af2c583a696a04": {
+   "sources": [
+    "naacl2025_00199:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "we select the following five graph properties"
+   }
+  },
+  "ltqa_090478d0ddf8d27f": {
+   "sources": [],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_0a98ae6877634bf1": {
+   "sources": [
+    "iccv2025_00782:p1"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_16a585ec64d3fe52": {
+   "sources": [
+    "iccv2025_02681:p1",
+    "iccv2025_02684:p1",
+    "iccv2025_02684:p6"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "X2I is trained on a 100K English corpus in 160 GPU hours. ... YOLOEv8-S surpasses YOLO-Worldv2-S by 3.5 AP"
+   }
+  },
+  "ltqa_1a7bdefccf618e42": {
+   "sources": [],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_22ff7b719c5625d4": {
+   "sources": [
+    "naacl2025_00080:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_2391a0f9afd48008": {
+   "sources": [
+    "naacl2025_00641:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "TORGO|WavLM|0.682|0.681|0.633|0.681|0.703|0.671|0.621|0.707 ... SSNCE|WavLM|0.547|0.547|0.486|0.547|0.523|0.358|0.234|0.553"
+   }
+  },
+  "ltqa_25546519dfb273c8": {
+   "sources": [
+    "iccv2025_00001:p2"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_26a8f5550df35020": {
+   "sources": [
+    "iccv2025_00456:p10",
+    "iccv2025_00456:p5",
+    "iccv2025_00456:p2"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_340528fbecedf89a": {
+   "sources": [
+    "iccv2025_00067:p2",
+    "iccv2025_00035:p3",
+    "iccv2025_00035:p2"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "comprising 20 million images and 1.8 billion token-mask pairs ... experiments on the KITTI dataset [11] with 13 corruption shift types"
+   }
+  },
+  "ltqa_394b3fcabbc496d9": {
+   "sources": [
+    "iccv2025_00760:p8",
+    "iccv2025_00760:p6"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "We update trajectories 6 times and set node count _B_ = 256 as a balance between performance and efficiency."
+   }
+  },
+  "ltqa_3bfb8111c92ba3d5": {
+   "sources": [
+    "acl2025_00111:p4",
+    "acl2025_00111:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "The \u03b1 updates use the EXP3 online learning algorithm (Auer, 2002) to adaptively adjust sampling probabilities to focus computation on tasks with large excess loss... This result establishes a standard O (1/\u221aT) convergence rate for the AMA-S algorithm"
+   }
+  },
+  "ltqa_4900eb2c71c890c8": {
+   "error": "RuntimeError('claude CLI failed (1): Permission deny rule \"SlashCommand\" matches no known tool \u2014 check for typos.\\n')"
+  }
+ }
+}

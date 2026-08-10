@@ -1,0 +1,475 @@
+{
+ "mode": "report",
+ "verdicts": {
+  "ltqa_03af2c583a696a04": {
+   "sources": [
+    "naacl2025_00199:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "we select the following five graph properties"
+   }
+  },
+  "ltqa_090478d0ddf8d27f": {
+   "sources": [],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_0a98ae6877634bf1": {
+   "sources": [
+    "iccv2025_00782:p1"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_16a585ec64d3fe52": {
+   "sources": [
+    "iccv2025_02681:p1",
+    "iccv2025_02684:p1",
+    "iccv2025_02684:p6"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "X2I is trained on a 100K English corpus in 160 GPU hours. ... YOLOEv8-S surpasses YOLO-Worldv2-S by 3.5 AP"
+   }
+  },
+  "ltqa_1a7bdefccf618e42": {
+   "sources": [],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_22ff7b719c5625d4": {
+   "sources": [
+    "naacl2025_00080:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_2391a0f9afd48008": {
+   "sources": [
+    "naacl2025_00641:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "TORGO|WavLM|0.682|0.681|0.633|0.681|0.703|0.671|0.621|0.707 ... SSNCE|WavLM|0.547|0.547|0.486|0.547|0.523|0.358|0.234|0.553"
+   }
+  },
+  "ltqa_25546519dfb273c8": {
+   "sources": [
+    "iccv2025_00001:p2"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_26a8f5550df35020": {
+   "sources": [
+    "iccv2025_00456:p10",
+    "iccv2025_00456:p5",
+    "iccv2025_00456:p2"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_340528fbecedf89a": {
+   "sources": [
+    "iccv2025_00067:p2",
+    "iccv2025_00035:p3",
+    "iccv2025_00035:p2"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "comprising 20 million images and 1.8 billion token-mask pairs ... experiments on the KITTI dataset [11] with 13 corruption shift types"
+   }
+  },
+  "ltqa_394b3fcabbc496d9": {
+   "sources": [
+    "iccv2025_00760:p8",
+    "iccv2025_00760:p6"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "We update trajectories 6 times and set node count _B_ = 256 as a balance between performance and efficiency."
+   }
+  },
+  "ltqa_3bfb8111c92ba3d5": {
+   "sources": [
+    "acl2025_00111:p4",
+    "acl2025_00111:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "The \u03b1 updates use the EXP3 online learning algorithm (Auer, 2002) to adaptively adjust sampling probabilities to focus computation on tasks with large excess loss... This result establishes a standard O (1/\u221aT) convergence rate for the AMA-S algorithm"
+   }
+  },
+  "ltqa_4900eb2c71c890c8": {
+   "sources": [
+    "iccv2025_02301:p1"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_4de695d77c51ca01": {
+   "sources": [
+    "naacl2025_00045:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_571b8ccefde36062": {
+   "sources": [
+    "iccv2025_02468:p3"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_5b08acb319329757": {
+   "sources": [
+    "iccv2025_02101:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_5e0dfcb644ec0a04": {
+   "sources": [],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_69178ae8aa769eda": {
+   "sources": [
+    "iccv2025_02606:p6",
+    "iccv2025_02607:p2"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_729fa13078b8135f": {
+   "sources": [],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_751e3be5540b9fa5": {
+   "sources": [
+    "naacl2025_00513:p4"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "GPT-J|82.73|82.90|82.82"
+   }
+  },
+  "ltqa_8e7d0874e09f6377": {
+   "sources": [
+    "iccv2025_01016:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_98ff929cb222a1b3": {
+   "sources": [
+    "naacl2025_01020:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_9c93b4c3fdb98c15": {
+   "sources": [
+    "naacl2025_00641:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "TORGO|WavLM|0.682|0.681|0.633|0.681|0.703|0.671|0.621|0.707 ... SSNCE|WavLM|0.547|0.547|0.486|0.547|0.523|0.358|0.234|0.553"
+   }
+  },
+  "ltqa_a24c157315314b97": {
+   "sources": [
+    "iccv2025_00213:p3",
+    "iccv2025_00213:p7"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "outperforms SOTA single-view object generation and scene reconstruction methods by 2.20 dB/23.25 and 1.34 dB/19.16 in PSNR/FID score, while enjoying a fast inference speed of \u223c 6s on a single A100 GPU"
+   }
+  },
+  "ltqa_a2c8b9763a7ce26e": {
+   "sources": [
+    "iccv2025_00058:p3"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_a467625518ca3ac4": {
+   "sources": [
+    "naacl2025_00065:p3"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "Sanskrit|\u0938\u0938\u092f\u0936\u092f\u093e\u092e\u0932\u093e\u092e\u0964|\u0938\u0938\u092f\u0936\u092f\u093e\u092e\u0932\u093e\u092e\u0964|200.0|7.7"
+   }
+  },
+  "ltqa_b0afd4b6df08954b": {
+   "sources": [
+    "iccv2025_00009:p5"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "For 100 objects, which matches the number of object proposals in the Mask3D [46] instance segmentation, this totals 29900 tokens."
+   }
+  },
+  "ltqa_b18f17b22f0bfdbe": {
+   "sources": [
+    "acl2025_00227:p3"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "FiSAO (Cui et al., 2024) leverages the model\u2019s own visual encoder as a fine-grained verifier to improve vision-language alignment by exploiting tokenlevel feedback from the visual encoder."
+   }
+  },
+  "ltqa_b61b62d2801d5f07": {
+   "sources": [
+    "iccv2025_00097:p1"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_ba83892a544258a6": {
+   "sources": [
+    "iccv2025_00699:p3"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "the number of timesteps for inversion can be safely reduced to 33.3% of that for diffusion, with almost no noticeable performance degradation"
+   }
+  },
+  "ltqa_bde426d34c7e10bd": {
+   "sources": [
+    "naacl2025_00627:p9",
+    "naacl2025_00627:p5",
+    "naacl2025_00627:p1"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "David M. Blei, A. Ng, and Michael I. Jordan. 2009. Latent dirichlet allocation."
+   }
+  },
+  "ltqa_c0b2f8616b032d4b": {
+   "sources": [],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_c95d638c01295a12": {
+   "sources": [
+    "iccv2025_02211:p2",
+    "iccv2025_02247:p7"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "StreamGS is **150 times** faster than CF3DGS ... offering a speedup of more than 100 _\u00d7_ over methods [6, 30] based on neural radiance fields [38]"
+   }
+  },
+  "ltqa_cbad41e189930190": {
+   "sources": [
+    "naacl2025_00069:p13"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "Kendall=0.149 Kendall=0.333 Kendall=0.109"
+   }
+  },
+  "ltqa_cf29b3a6608039ea": {
+   "sources": [
+    "acl2025_00597:p5",
+    "acl2025_00279:p19"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "EvoPrompt(DE)-OPTS(TS)|51.83|55.93|59.24 ... P(True)|**41% (8.4)**|**46% (18.6)**|**1.6%**|**1.1%**"
+   }
+  },
+  "ltqa_cf4bd6505d859121": {
+   "sources": [
+    "iccv2025_01015:p3"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "|**LLM Tasks**|7M<br>|62.49<br>|23.21<br>|66.11<br>|19.26<br>|57.50<br>|3.87<br>|3.92<br>|43.78<br>|\n||7M+2M|64.67|28.80|69.90|30.60|57.67|3.84|3.92|47.03| ... |**LLM Tasks**|7M<br>|69.38<br>|20.71<br>|68.54<br>|31.46<br>|63.46<br>|4.61<br>|4.54<br>|49.29<br>|\n||7M+2M|71.45|27.78|69.37|40.18|64.34|4"
+   }
+  },
+  "ltqa_d2b9a56db69fe43c": {
+   "sources": [
+    "cvpr2025_01603:p9",
+    "cvpr2025_01603:p3",
+    "neurips2025_03867:p12"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_d89df503ec813f2e": {
+   "sources": [
+    "iccv2025_00052:p5"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_dada5a958af5068b": {
+   "sources": [
+    "iccv2025_02453:p7"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "the layer index for hidden states collection _l_ to be middle layer 16"
+   }
+  },
+  "ltqa_db8e3f7d548a7d24": {
+   "sources": [
+    "naacl2025_00010:p6",
+    "naacl2025_00010:p17"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_dc59b0be539a1b22": {
+   "sources": [
+    "iccv2025_00034:p8"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_dcaf2cccb716dcea": {
+   "sources": [
+    "iccv2025_00046:p2",
+    "iccv2025_00046:p7",
+    "iccv2025_00046:p6"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "For FocalPETR-r18-1408x512, tgGBC reduces inference time by 15.47%, making the model 1._18_\u00d7 faster. For StreamPETR-vov-1600x640, tgGBC achieves a 16.11% reduction in inference time, speeding up the model by 1._19_\u00d7."
+   }
+  },
+  "ltqa_de53de0c4394d292": {
+   "sources": [
+    "iccv2025_01838:p3",
+    "iccv2025_01838:p4"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_eb04a1b29408f7bb": {
+   "sources": [
+    "iccv2025_00030:p6",
+    "iccv2025_00030:p7",
+    "iccv2025_00030:p8"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_f0de7fb4352ad29c": {
+   "sources": [
+    "naacl2025_00683:p37",
+    "naacl2025_00683:p4",
+    "naacl2025_00683:p38"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_f399a24775b6f0b8": {
+   "sources": [
+    "iccv2025_02396:p6",
+    "iccv2025_02396:p1"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "GFP (Ours)|Hierarchical|1.97G|1.57G|0.64G|**3h14m**|**6.2**_\u00d7_|**85.9**|**92.0**"
+   }
+  },
+  "ltqa_f6ae14ff5b8d177b": {
+   "sources": [
+    "iccv2025_00928:p6"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_f7ead099a16ddbcd": {
+   "sources": [
+    "naacl2025_00327:p5",
+    "naacl2025_00327:p2"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "adjusts whenever the LLM experiences a negative prediction change, i.e., the prediction changes from true to false"
+   }
+  },
+  "ltqa_fca1b7d3c8a697aa": {
+   "sources": [
+    "iccv2025_00693:p2",
+    "iccv2025_00693:p7",
+    "iccv2025_00693:p8"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "ltqa_ffb8499a6cbd3c4d": {
+   "sources": [
+    "iccv2025_00948:p5",
+    "iccv2025_01788:p6",
+    "iccv2025_00458:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "ViT-S|MobileNetV2|92.04|73.68|73.54|70.67|68.46|78.14|72.77|69.80|72.54|78.45|**82.10** ... FitNet with MSE loss gets only 24.06% top-1 accuracy when the teacher is ConvNeXtT and the student is Swin-P in CIFAR100 Tab. 1"
+   }
+  }
+ }
+}

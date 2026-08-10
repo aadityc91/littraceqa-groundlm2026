@@ -1,0 +1,55 @@
+{"query_id": "q_001", "gold_papers": [{"paper_id": "acl2025_00005"}, {"paper_id": "naacl2025_00866"}, {"paper_id": "emnlp2025_03010"}, {"paper_id": "naacl2025_00841"}], "evidence": [], "answer": {}}
+{"query_id": "q_002", "gold_papers": [{"paper_id": "acl2025_02422"}], "evidence": [], "answer": {}}
+{"query_id": "q_003", "gold_papers": [{"paper_id": "neurips2025_01320"}], "evidence": [], "answer": {}}
+{"query_id": "q_004", "gold_papers": [{"paper_id": "neurips2025_01307"}], "evidence": [], "answer": {}}
+{"query_id": "q_005", "gold_papers": [{"paper_id": "neurips2025_01635"}], "evidence": [], "answer": {}}
+{"query_id": "q_006", "gold_papers": [{"paper_id": "neurips2025_01787"}], "evidence": [], "answer": {}}
+{"query_id": "q_007", "gold_papers": [{"paper_id": "neurips2025_02000"}], "evidence": [], "answer": {}}
+{"query_id": "q_008", "gold_papers": [{"paper_id": "neurips2025_02080"}], "evidence": [], "answer": {}}
+{"query_id": "q_009", "gold_papers": [{"paper_id": "iclr2025_01778"}], "evidence": [], "answer": {}}
+{"query_id": "q_010", "gold_papers": [{"paper_id": "iclr2025_01778"}], "evidence": [], "answer": {}}
+{"query_id": "q_011", "gold_papers": [{"paper_id": "neurips2025_01597"}], "evidence": [], "answer": {}}
+{"query_id": "q_012", "gold_papers": [{"paper_id": "iclr2025_01984"}], "evidence": [], "answer": {}}
+{"query_id": "q_013", "gold_papers": [{"paper_id": "neurips2025_00264"}], "evidence": [], "answer": {}}
+{"query_id": "q_014", "gold_papers": [{"paper_id": "neurips2025_00264"}], "evidence": [], "answer": {}}
+{"query_id": "q_015", "gold_papers": [{"paper_id": "neurips2025_00264"}], "evidence": [], "answer": {}}
+{"query_id": "q_017", "gold_papers": [{"paper_id": "icml2025_02443"}], "evidence": [], "answer": {}}
+{"query_id": "q_018", "gold_papers": [{"paper_id": "iclr2025_00630"}], "evidence": [], "answer": {}}
+{"query_id": "q_019", "gold_papers": [{"paper_id": "icml2025_02443"}], "evidence": [], "answer": {}}
+{"query_id": "q_020", "gold_papers": [{"paper_id": "naacl2025_00649"}, {"paper_id": "naacl2025_00952"}, {"paper_id": "naacl2025_00722"}, {"paper_id": "naacl2025_01025"}, {"paper_id": "naacl2025_00895"}, {"paper_id": "naacl2025_00361"}, {"paper_id": "naacl2025_00280"}], "evidence": [], "answer": {}}
+{"query_id": "q_021", "gold_papers": [{"paper_id": "iccv2025_01741"}], "evidence": [], "answer": {}}
+{"query_id": "q_022", "gold_papers": [{"paper_id": "icml2025_02895"}, {"paper_id": "icml2025_00710"}], "evidence": [], "answer": {}}
+{"query_id": "q_023", "gold_papers": [{"paper_id": "cvpr2025_00297"}, {"paper_id": "cvpr2025_00593"}, {"paper_id": "cvpr2025_00622"}, {"paper_id": "cvpr2025_00656"}, {"paper_id": "cvpr2025_02174"}, {"paper_id": "cvpr2025_01112"}, {"paper_id": "cvpr2025_01796"}, {"paper_id": "cvpr2025_02360"}, {"paper_id": "cvpr2025_02317"}], "evidence": [], "answer": {}}
+{"query_id": "q_024", "gold_papers": [{"paper_id": "neurips2025_04875"}], "evidence": [], "answer": {}}
+{"query_id": "q_025", "gold_papers": [{"paper_id": "iccv2025_02561"}, {"paper_id": "iccv2025_01943"}, {"paper_id": "icml2025_02399"}, {"paper_id": "iclr2025_02913"}], "evidence": [], "answer": {}}
+{"query_id": "q_026", "gold_papers": [{"paper_id": "neurips2025_03561"}], "evidence": [], "answer": {}}
+{"query_id": "q_027", "gold_papers": [{"paper_id": "cvpr2025_00798"}], "evidence": [], "answer": {}}
+{"query_id": "q_028", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_029", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_030", "gold_papers": [{"paper_id": "cvpr2025_01664"}, {"paper_id": "cvpr2025_01931"}, {"paper_id": "cvpr2025_01939"}, {"paper_id": "eccv2024_01801"}], "evidence": [], "answer": {}}
+{"query_id": "q_031", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_032", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_033", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_034", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_035", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_036", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_037", "gold_papers": [{"paper_id": "iclr2025_00706"}, {"paper_id": "cvpr2025_00533"}, {"paper_id": "icml2025_01954"}, {"paper_id": "neurips2025_05262"}], "evidence": [], "answer": {}}
+{"query_id": "q_038", "gold_papers": [{"paper_id": "iclr2025_00911"}, {"paper_id": "iclr2025_03178"}, {"paper_id": "naacl2025_01016"}, {"paper_id": "iclr2025_00310"}], "evidence": [], "answer": {}}
+{"query_id": "q_039", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_040", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_041", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_042", "gold_papers": [{"paper_id": "iclr2025_00615"}, {"paper_id": "icml2025_01371"}, {"paper_id": "iclr2025_03463"}, {"paper_id": "iclr2025_03031"}], "evidence": [], "answer": {}}
+{"query_id": "q_043", "gold_papers": [{"paper_id": "iclr2025_00706"}, {"paper_id": "cvpr2025_00533"}, {"paper_id": "icml2025_01954"}, {"paper_id": "neurips2025_05262"}], "evidence": [], "answer": {}}
+{"query_id": "q_044", "gold_papers": [{"paper_id": "icml2025_00188"}, {"paper_id": "iclr2025_00978"}, {"paper_id": "iclr2025_00401"}, {"paper_id": "acl2025_02365"}], "evidence": [], "answer": {}}
+{"query_id": "q_045", "gold_papers": [{"paper_id": "iclr2025_02715"}, {"paper_id": "iclr2025_03498"}, {"paper_id": "neurips2025_02302"}, {"paper_id": "acl2025_00126"}], "evidence": [], "answer": {}}
+{"query_id": "q_046", "gold_papers": [{"paper_id": "iclr2025_00706"}, {"paper_id": "cvpr2025_00533"}, {"paper_id": "icml2025_01954"}, {"paper_id": "neurips2025_05262"}], "evidence": [], "answer": {}}
+{"query_id": "q_047", "gold_papers": [{"paper_id": "icml2025_00188"}, {"paper_id": "iclr2025_00978"}, {"paper_id": "iclr2025_00401"}, {"paper_id": "acl2025_02365"}], "evidence": [], "answer": {}}
+{"query_id": "q_048", "gold_papers": [{"paper_id": "iclr2025_02715"}, {"paper_id": "iclr2025_03498"}, {"paper_id": "neurips2025_02302"}, {"paper_id": "acl2025_00126"}], "evidence": [], "answer": {}}
+{"query_id": "q_049", "gold_papers": [{"paper_id": "neurips2025_05262"}], "evidence": [], "answer": {}}
+{"query_id": "q_050", "gold_papers": [{"paper_id": "icml2025_00188"}, {"paper_id": "iclr2025_00978"}, {"paper_id": "iclr2025_00401"}, {"paper_id": "acl2025_02365"}], "evidence": [], "answer": {}}
+{"query_id": "q_051", "gold_papers": [{"paper_id": "neurips2025_03461"}], "evidence": [], "answer": {}}
+{"query_id": "q_052", "gold_papers": [{"paper_id": "cvpr2025_01400"}], "evidence": [], "answer": {}}
+{"query_id": "q_053", "gold_papers": [{"paper_id": "iccv2025_00545"}], "evidence": [], "answer": {}}
+{"query_id": "q_054", "gold_papers": [{"paper_id": "iccv2025_00545"}, {"paper_id": "neurips2025_02398"}, {"paper_id": "neurips2025_04722"}, {"paper_id": "neurips2025_03573"}], "evidence": [], "answer": {}}
+{"query_id": "q_055", "gold_papers": [{"paper_id": "acl2025_01931"}], "evidence": [], "answer": {}}
+{"query_id": "q_056", "gold_papers": [{"paper_id": "iccv2025_00615"}, {"paper_id": "cvpr2025_00503"}, {"paper_id": "iccv2025_00496"}, {"paper_id": "neurips2025_03290"}], "evidence": [], "answer": {}}

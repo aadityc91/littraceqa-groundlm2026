@@ -1,0 +1,530 @@
+{
+ "mode": "report",
+ "verdicts": {
+  "q_001": {
+   "sources": [
+    "acl2025_00005:p6"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "Ours500_\u2192_1|**63.49**|**45.72**|**41.36**|**22.38**|**21.37**|**7.41**|**30.67**|**16.83**|**54.61**|**42.40**|**42.30**|**26.95**|\n|ICAE500_\u2192_1|44.49|27.27|26.65|11.21|14.24|4.45|6.19|2.19|10.24|6.37|20.36|10.30|\n|Absolute\u2206|18.99|18.45|14.70|11.16|7.12|2.96|24.48|14.63|44.37|36.03|21.93|16.64|"
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "Absolute\u2206|18.99|18.45|14.70|11.16|7.12|2.96|24.48|14.63|44.37|36.03|21.93|16.64|"
+   }
+  },
+  "q_002": {
+   "sources": [],
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_003": {
+   "sources": [
+    "neurips2025_01320:p12"
+   ],
+   "freeform": {
+    "supported": true,
+    "quote": "[24] Freda Shi, Mirac Suzgun, Markus Freitag, Xuezhi Wang, Suraj Srivats, Soroush Vosoughi, Hyung Won Chung, Yi Tay, Sebastian Ruder, Denny Zhou, et al. Language models are multilingual chain-of-thought reasoners."
+   }
+  },
+  "q_004": {
+   "sources": [
+    "neurips2025_01307:p7"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "(a) Qwen2.5-14B (b) Qwen2.5-32B"
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "(a) Qwen2.5-14B (b) Qwen2.5-32B"
+   }
+  },
+  "q_005": {
+   "sources": [
+    "neurips2025_01635:p14"
+   ],
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_006": {
+   "sources": [
+    "neurips2025_01787:p5",
+    "neurips2025_01787:p6"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "At maximum scale, the GPT ranking system without area control achieves 20.00 average citations, while the version with area control reaches 18.97 average citations."
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "At maximum scale, the GPT ranking system without area control achieves 20.00 average citations, while the version with area control reaches 18.97 average citations."
+   }
+  },
+  "q_007": {
+   "sources": [
+    "neurips2025_02000:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "Assistant: \u201c E xplain: click Hotel icon on page_0. Action: click(835,65)  \""
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "Assistant: \u201c E xplain: click Hotel icon on page_0. Action: click(835,65)  \""
+   }
+  },
+  "q_008": {
+   "sources": [
+    "neurips2025_02080:p8"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "Table 2: Interaction synthesis results on the 3D-FUTURE dataset [30]."
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "Table 2: Interaction synthesis results on the 3D-FUTURE dataset [30]."
+   }
+  },
+  "q_009": {
+   "sources": [
+    "iclr2025_01778:p8"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   },
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_010": {
+   "sources": [
+    "iclr2025_01778:p8"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   },
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_011": {
+   "sources": [
+    "neurips2025_01597:p9"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "|_\u03c0_0 [23]|0.70|**0.75**|0.55|0.35|0.59|0.65|0.75|0.65|0.40|0.61|\n|FiS-VLA|**0.80**|**0.75**|**0.70**|**0.45**|**0.68**|**0.80**|**0.80**|**0.75**|**0.60**|**0.74**|"
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "Agilex<br>Lift ball ... |_\u03c0_0 [23]|0.70|**0.75**|0.55|0.35|0.59| ... |FiS-VLA|**0.80**|**0.75**|**0.70**|**0.45**|**0.68**|"
+   }
+  },
+  "q_012": {
+   "sources": [
+    "iclr2025_01984:p8"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   },
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_013": {
+   "sources": [
+    "neurips2025_00264:p2"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   },
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_014": {
+   "sources": [
+    "neurips2025_00264:p7"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "|Qwen-turbo||Self-Refnement|76.43|74.00|23.00|\n||MltiAt|MorghAgent<br>MetaGPT|16.43<br>63.57|56.00<br>51.00|9.00<br>20.00|\n||u-gen|AFLOW|**82.14**|57.00|22.00|\n|||GPTSwarm|79.29|75.00|30.00|\n|||**AgentNet**|81.43|**92.00**|**32.00**|"
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "|Qwen-turbo||Self-Refnement|76.43|74.00|23.00|\n|||**AgentNet**|81.43|**92.00**|**32.00**|"
+   }
+  },
+  "q_015": {
+   "sources": [
+    "neurips2025_00264:p1"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "By minimizing centralized control and data exchange, AgentNet enables fault-tolerant, privacy-preserving collaboration across organizations."
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "By minimizing centralized control and data exchange, AgentNet enables fault-tolerant, privacy-preserving collaboration across organizations."
+   }
+  },
+  "q_017": {
+   "sources": [
+    "icml2025_02443:p1"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   },
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_018": {
+   "sources": [
+    "iclr2025_00630:p7"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   },
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_019": {
+   "sources": [
+    "icml2025_02443:p10"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "Bell, J. H., Bonawitz, K. A., Gascon, A., Lepoint, T., and\u00b4 Raykova, M. ... Bonawitz, K., Ivanov, V., Kreuter, B., Marcedone, A., McMahan, H. B., Patel, S., Ramage, D., Segal, A., and Seth, K. ... Bonawitz, K., Eichner, H., Grieskamp, W., Huba, D., Ingerman, A., Ivanov, V., Kiddon, C., Konecn\u02c7 y, J."
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "Bell, J. H., Bonawitz, K. A., Gascon, A., Lepoint, T., and\u00b4 Raykova, M. ... Bonawitz, K., Ivanov, V., Kreuter, B., Marcedone, A., McMahan, H. B., Patel, S., Ramage, D., Segal, A., and Seth, K. ... Bonawitz, K., Eichner, H., Grieskamp, W., Huba, D., Ingerman, A., Ivanov, V., Kiddon, C., Konecn\u02c7 y, J."
+   }
+  },
+  "q_020": {
+   "sources": [
+    "naacl2025_00649:p2",
+    "naacl2025_00649:p3",
+    "naacl2025_00649:p1"
+   ],
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_021": {
+   "sources": [
+    "iccv2025_01741:p6",
+    "iccv2025_01741:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "ORION (Ours)|-|NC|C<br>|**77.74**(**+14.28**)|**54.62**(**+19.61**"
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "We train and evaluate ORION on the Bench2drive dataset [24]... we use the base set (1000 clips) for fair comparison with all the other baselines"
+   }
+  },
+  "q_024": {
+   "sources": [
+    "neurips2025_04875:p4",
+    "neurips2025_04875:p2"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "|`Qwen2.5-Math-7B`|12_._9|35_._6|46_._7|29_._1|31_._1|\n|w/**TTRL**|40_._2|68_._1|83_._4|27_._7|54_._9|\n|\u2206|+27_._3|+32_._5|+36_._7|_\u2212_1_._4|+23_._8|"
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "|`Qwen2.5-Math-7B`|12_._9|35_._6|46_._7|29_._1|31_._1|\n|w/**TTRL**|40_._2|68_._1|83_._4|27_._7|54_._9|\n|\u2206|+27_._3|+32_._5|+36_._7|_\u2212_1_._4|+23_._8|"
+   }
+  },
+  "q_025": {
+   "sources": [
+    "iccv2025_01943:p5",
+    "iccv2025_01943:p1",
+    "iccv2025_01943:p4"
+   ],
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_026": {
+   "sources": [
+    "neurips2025_03561:p8"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   },
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_027": {
+   "sources": [
+    "cvpr2025_00798:p9"
+   ],
+   "freeform": {
+    "supported": true,
+    "quote": "[3] Nikos Athanasiou, Mathis Petrovich, Michael J. Black, and G\u00a8ul Varol. SINC: Spatial composition of 3D human motions for simultaneous action generation."
+   }
+  },
+  "q_031": {
+   "sources": [
+    "iclr2025_03463:p3",
+    "iclr2025_03463:p7"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "dFID at t = 0.2 increases up to 3.5 in the truncated training"
+   }
+  },
+  "q_032": {
+   "sources": [
+    "iclr2025_03463:p9"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "we observe that the log-Student- t distribution with \u03c3 = 0.2, \u03bd = 0.01 is the best among the three. Hence we use \u03c3 = 0.2, \u03bd = 0.01 in all the experiments."
+   }
+  },
+  "q_033": {
+   "sources": [
+    "iclr2025_00615:p19"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": "|1_/t_<sup>2</sup>+ 1|6.78|**3.12**|\n|1_/t_<sup>2</sup>+ 1_/\u03c3_<sup>2</sup><br>data<br>|5.51|3.18|"
+   }
+  },
+  "q_034": {
+   "sources": [
+    "icml2025_01371:p9"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "ImageNet-256_\u00d7_256|46.44|47.32|27.33|28.67|**27.01**\n\nCIFAR-10|3.77|3.45|2.39|**2.10**|2.53"
+   }
+  },
+  "q_035": {
+   "sources": [
+    "iclr2025_00615:p24",
+    "iclr2025_00615:p25",
+    "iclr2025_03031:p29"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "For both sCT and sCD, we initialize from the teacher diffusion model trained with the settings in Appendix G.1, and use RAdam optimizer (Liu et al., 2019) with learning rate of 0.0001"
+   }
+  },
+  "q_036": {
+   "sources": [
+    "iclr2025_03463:p6",
+    "iclr2025_03463:p9",
+    "iclr2025_03031:p27"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_037": {
+   "sources": [
+    "iclr2025_00706:p14",
+    "iclr2025_00706:p17"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "with a maximum AP of 53.7% achieved at _N_ = 32... An optimal AP of 54.0% is achieved at _T_ = 5"
+   }
+  },
+  "q_038": {
+   "sources": [
+    "iclr2025_00911:p9",
+    "iclr2025_00911:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "LLM-Pruner requires training additional 1.2 billion parameters to maintain the model performance on LLaMA-7B, whereas Dobi-SVD only trains 224 parameters."
+   }
+  },
+  "q_039": {
+   "sources": [
+    "icml2025_01371:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "We use time-dependent Laplace kernels of the form _ks,t_ ( _x, y_ ) = exp( _\u2212w_ ( _s, t_ ) max( _\u2225x \u2212 y\u2225_ 2 _, \u03f5_ ) _/D_ )... and _w_ \u02dc( _s, t_ ) = 1 _/|c_ out( _s, t_ ) _|_ ."
+   }
+  },
+  "q_040": {
+   "sources": [
+    "icml2025_01371:p31",
+    "icml2025_01371:p5"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "_r_(_s, t_)|max(_s, \u03b7_<sup>_\u2212_1</sup>(_\u03b7t \u2212_<sup>(</sup><sup>_\u03b7_max</sup><sup>_\u2212\u03b7_min)</sup><br>2<sup>15</sup><br>))||max(_s,_|_\u03b7_<sup>_\u2212_1</sup>(_\u03b7t \u2212_<sup>(</sup><sup>_\u03b7_max</sup><br>2|<sup>_\u2212\u03b7_min)</sup><br><sup>12</sup><br>))|"
+   }
+  },
+  "q_041": {
+   "sources": [
+    "iclr2025_00615:p25",
+    "iclr2025_03463:p22",
+    "iclr2025_03031:p29"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_042": {
+   "sources": [
+    "icml2025_01371:p31",
+    "iclr2025_03031:p28",
+    "iclr2025_03031:p29"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_043": {
+   "sources": [
+    "cvpr2025_00533:p6",
+    "cvpr2025_00533:p1"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_044": {
+   "sources": [
+    "icml2025_00188:p6",
+    "iclr2025_00978:p7",
+    "iclr2025_00978:p18"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "D<sup>2</sup>PO (ours)|**47.4**|**53.5**|**47.3**|7.8|**57.2**|**59.7**|**66.4**|8.3|**57.3**|**62.1**|**62.3**|**8.6**"
+   }
+  },
+  "q_045": {
+   "sources": [
+    "iclr2025_02715:p17"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_046": {
+   "sources": [
+    "cvpr2025_00533:p8"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "Based on these experiments, we empirically set _\u03b3_ to 1.5, as it yields the best performance."
+   }
+  },
+  "q_047": {
+   "sources": [
+    "iclr2025_00978:p8",
+    "iclr2025_00978:p9"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_048": {
+   "sources": [],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   }
+  },
+  "q_049": {
+   "sources": [
+    "neurips2025_05262:p15",
+    "neurips2025_05262:p6",
+    "neurips2025_05262:p9"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "Epochs|600|\n|**Optimizer**|SGD| ... adjusting the MLP ratio from 4 to 1.5 (or 2 for N / S / M scale models)"
+   }
+  },
+  "q_050": {
+   "sources": [
+    "icml2025_00188:p7"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "w/o sg|2.7|3.7|7.7|5.4|6.3|27.2|27.7|25.8|20.3|20.7"
+   }
+  },
+  "q_051": {
+   "sources": [
+    "neurips2025_03461:p6"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "we set the parameters as _\u03b1_ = 1 _/_ 255, _\u03b2_ = 8 _/_ 255, _N_ = 10, and _\u03f5_ = 2"
+   }
+  },
+  "q_053": {
+   "sources": [
+    "iccv2025_00545:p7"
+   ],
+   "multiple_choice": {
+    "supported": true,
+    "quote": "**DetAny3D (ours)****_w/_ Ground Truth**|**38.0**|**36.7**|**35.9**|**38.68**|**37.55**|**46.14**|**50.62**|**56.82**|**15.98**|**34.38**|"
+   },
+   "freeform": {
+    "supported": true,
+    "quote": "**DetAny3D (ours)****_w/_ Ground Truth**|**38.0**|**36.7**|**35.9**|**38.68**|**37.55**|**46.14**|**50.62**|**56.82**|**15.98**|**34.38**|"
+   }
+  },
+  "q_055": {
+   "sources": [
+    "acl2025_01931:p3",
+    "acl2025_01931:p22"
+   ],
+   "multiple_choice": {
+    "supported": false,
+    "quote": ""
+   },
+   "freeform": {
+    "supported": false,
+    "quote": ""
+   }
+  }
+ }
+}

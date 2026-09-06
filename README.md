@@ -234,3 +234,11 @@ Note T1 is pinned to the stage-1c artifact it was measured against
 (`PAGESELECT_PREDS` overrides). The evaluation units depend on which papers
 stage 1 retrieved, so running it against later predictions measures something
 subtly different — the harness caught exactly that when stage 1 changed.
+
+## System paper
+
+The camera-ready source and PDF of the system paper are in [`paper/`](paper/):
+*PageRecall: Measuring Page Selection in Literature-Grounded Question Answering*,
+GroundLM 2026 (EMNLP 2026 workshop), shared-task system paper, team Everest.
+Build it with `latexmk -pdf littraceqa_system.tex` inside `paper/`; the
+citation entry is `paper/chauhan-2026-pagerecall.bib`.

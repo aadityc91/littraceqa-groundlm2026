@@ -30,8 +30,9 @@ We describe our system for LitTraceQA (GroundLM @ EMNLP 2026): given a research
 question, retrieve the relevant papers from a pool of 27,487, cite the page and the table or figure where the answer lives, and answer in a
 requested format. Our main finding
 is that evidence grounding is limited by \emph{retrieval}, not by reading. The page selector put the annotator's page, which we call the gold page, in
-front of the model that locates evidence only 52.6\% of the time, while that model was
-94\% accurate whenever the page was present. When the page was missing it rarely said so: of 45 such cases it returned nothing 14 times, a wrong page 24 times, and a
+front of the model that locates evidence only about half the time (52.6\% gold-page
+recall), while that model, given the page, cited the right one in 45 of the 48
+locators it emitted (94\%). When the page was missing it rarely said so: of 45 such cases it returned nothing 14 times, a wrong page 24 times, and a
 correct page 7 times, so the pipeline failed quietly almost twice as often as it
 failed visibly. Since the failure was that the right page was never shown, the fix is to stop
 choosing: each retrieved paper fits in the model's context, so we show it whole.
@@ -65,10 +66,11 @@ On this task the answer is the selector.
 Our contributions are:
 \begin{itemize}
 \item A controlled measurement isolating page selection from paper retrieval
-  (\S\ref{sec:pageselect}), showing 52.6\% selector recall against 94\%
-  conditional reader accuracy, and the observation that the reader fails
-  silently: absent the gold page it still emits a locator 69\% of the
-  time, correct 23\% of the time.
+  (\S\ref{sec:pageselect}): over 97 units the selector showed the reader the
+  gold page only about half the time (52.6\% gold-page recall), while the
+  reader, given the gold page, cited the right page in 45 of the 48 locators it
+  emitted (94\%). Without the gold page it rarely abstained: in 31 of 45 units
+  it emitted a locator anyway, and only 7 of those 31 were correct.
 \item A cautionary result on tuning a system to a development split: we fixed
   how many papers to predict per question from the development distribution, and
   it transferred badly (\S\ref{sec:setsize}).
@@ -87,18 +89,17 @@ directly. QASPER \cite{dasigi2021qasper} scores evidence-paragraph selection alo
 answering, and isolates the two with oracle experiments that hand models the
 gold evidence, the same decomposition our conditional measurement makes at page
 level. Context24 \cite{chan2024context24} targets figure- and table-level evidence for
-scientific claims, the granularity our caption index serves; participant
-systems there likewise used captions as a retrieval representation
-\cite{bolucu2024csiro}.
+scientific claims, the granularity our caption index serves; a participant system there likewise used captions as a retrieval
+representation \cite{bolucu2024csiro}.
 
 For locating evidence inside long documents, one line of work retrieves
 \emph{page images} directly using late interaction \cite{khattab2020colbert},
 notably ColPali \cite{faysse2025colpali} and M3DocRAG
 \cite{cho2024m3docrag}, which sidestep text extraction entirely. These are the
 natural stronger baselines for our selector, and we discuss why we did not adopt
-them in \S\ref{sec:pageselect}. MMLongBench-Doc \cite{ma2024mmlongbench} and
-LongDocURL \cite{deng2025longdocurl} score evidence localisation explicitly and would be suitable external validation
-for this component.
+them in \S\ref{sec:pageselect}. LongDocURL \cite{deng2025longdocurl} scores evidence locating explicitly and
+MMLongBench-Doc \cite{ma2024mmlongbench} annotates evidence pages; both would be
+suitable external validation for this component.
 
 Our \emph{structural anchors} (\S\ref{sec:anchors}), deterministic lookups that
 resolve a question naming ``Table 3'' or ``the 24th reference'' against the
@@ -260,8 +261,10 @@ evidence pages for that paper, and the measurement involves no model calls, so i
 is deterministic and free to repeat.
 
 \paragraph{Result.}
-The original policy (BM25 over pages, top 4) achieves 52.6\% gold-page recall.
-The comparison that matters is conditional:
+The original policy (BM25 over pages, top 4) achieves 52.6\% gold-page recall:
+the fraction of a unit's gold pages among the four shown, averaged over the 97
+units. At least one gold page was shown in 52 of them, and the comparison that
+matters is conditional on that:
 
 \begin{center}
 \small
@@ -275,8 +278,8 @@ not shown & 45 & 31 & 7 (23\%) \\
 \end{tabular}
 \end{center}
 
-Given the right page, the reader is 94\% accurate, so most of the evidence
-deficit sits upstream of it. Prompt engineering on the reader cannot move a
+Given the right page, the reader cites it correctly in 45 of the 48 locators it
+emits (94\%), so most of the evidence deficit sits upstream of it. Prompt engineering on the reader cannot move a
 number gated at 52.6\%.
 
 The second row is its own finding. When the gold page was not among the four pages the original selector showed,

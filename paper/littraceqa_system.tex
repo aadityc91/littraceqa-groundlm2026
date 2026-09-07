@@ -149,15 +149,17 @@ fetched at run time from publisher and proceedings sources; those PDFs are not
 redistributed. No synthetic or generated training data is used. The response
 cache is released separately from the code because its vision entries contain
 verbatim transcriptions of tables from copyrighted papers.
-One full run of the pipeline over both splits consumes 965 model calls, measured
-by replaying it against the cache: evidence location 222, option-order voting
-182, answer synthesis 126, verification 126, vision transcription 117,
-entailment auditing 97 and retrieval selection 95, plus 64 calls that resolve
-the corpus-scan questions and are cached at question level. The released cache
+One full run of the pipeline over both splits consumes 965 model calls in seven
+categories, measured by replaying it against the cache: evidence location 222,
+option-order voting 182, answer synthesis 126, verification 126, vision
+transcription 117, entailment auditing 97 and retrieval selection 95; a further
+64 question-level calls resolve the corpus-scan questions, for 1{,}029 in all. The released cache
 holds 2{,}012 entries; the excess is superseded configurations accumulated
-during development. Throughput across measured bursts ranged from five to seven seconds per call at
-four concurrent workers, so a 55-question run costs roughly an hour of
-wall-clock time; retrieval indexes are built once on CPU. No GPU is used at any stage.
+during development. Throughput, measured from response-cache write times over the three largest
+recorded runs (298--365 fresh calls each), was one completed call every three to
+five seconds in aggregate with four concurrent workers, so a full run over both
+splits costs roughly an hour to an hour and a half of wall-clock time; retrieval
+indexes are built once on CPU. No GPU is used at any stage.
 
 \begin{figure}[t]
 \centering
@@ -224,9 +226,10 @@ full-text check of the shortlist.
 \paragraph{PDF acquisition.}
 Roughly 44\% of the pool carries an OpenReview URL that blocks scripted fetches, so we try the publisher URL, then the official proceedings mirror, and only then
 arXiv. The order matters because a preprint is a different document with
-different pagination, and page is part of the scored evidence key: gold pages
-agree with our parse about 69--76\% of the time on official copies against about
-41\% on preprints. On the test split every predicted paper was acquired, and all
+different pagination, and page is part of the scored evidence key: on development, gold table and figure pages agree with our parse in 59 of 82
+locators (72\%) on official copies, 33 of 48 for papers fetched from the
+proceedings mirrors and 26 of 34 from publisher PDFs, against about 41\% on
+preprints in an earlier measurement. On the test split every predicted paper was acquired, and all
 42 OpenReview-blocked papers resolved to official copies.
 
 \paragraph{Parsing.}
@@ -330,8 +333,9 @@ BM25-8 $\cup$ anchors & 75.8\% & 9.9 \\
 characters of each page against BM25's full page, so this row is a lower bound
 and not a like-for-like comparison.}
 
-A full paper is $\approx$19k tokens at the median (26k at p90), comfortably
-within the context budget. Since any change to the selector invalidates the
+A full paper is $\approx$19k tokens at the median (26k at p90) across the 97
+units, estimated at four characters per token, comfortably within the context
+budget. Since any change to the selector invalidates the
 prompt cache and forces the same full re-run regardless of its size, there is no
 reason to buy 65\% when 100\% costs the same. We therefore show the whole paper in document order. BM25 unioned with the anchors (\S\ref{sec:anchors}) survives only as a fallback
 for papers above a page cap, which on the test split never triggered: it is a
@@ -395,8 +399,9 @@ performed while reading. Second, \emph{scored identifiers}: the evidence key
 includes \texttt{citation\_id} and \texttt{equation\_id}, which we extract
 directly from the question when it states them. Our test submission carries 12
 and 6 of these respectively; emitting a page without them mismatches gold by
-construction, which is what cost us 0.091 evidence $F_1$ when the evaluator
-began scoring those fields.
+construction, which is what cost us 0.091 evidence $F_1$ on development (0.456 to 0.365 on the
+frozen submission) when the evaluator began scoring those fields, before the
+fix.
 
 Anchors 1 and 3 are exact: a caption index and a numbered reference list each
 map a name to a single page. Anchors 2 and 4 over-trigger, because the string
@@ -418,7 +423,7 @@ We disclosed this as a development-fit choice.
 It transferred badly. On the test split the mapping step returns a median of two
 papers per component (0:5, 1:20, 2:22, 3:7, 4:4, 6:3 across 61 components), so
 padding invented roughly two papers per question. Paper precision fell from
-0.840 on development to \textbf{0.453} on test while recall held at 0.773,
+0.840 on development to \textbf{0.453} on test while test recall was 0.773,
 dropping paper $F_1$ to 0.517 and the composite score to 0.489. (That 0.840 is
 development \emph{precision} under this padded configuration; it is coincidence
 that it equals the final system's paper $F_1$ in Table~\ref{tab:results}, whose
